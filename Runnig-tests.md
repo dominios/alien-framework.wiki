@@ -1,12 +1,10 @@
 # Running unit tests on Windows #
 
-Place downloaded `.phar` archive of PHPUnit framework in directory one level before project itself and navigate to that directory.
+1. Go to project directory and install application:
+`composer install`
 
-Then run from command line (assume php is already added to system path):
-
-`php phpunit.phar --bootstrap alien-framework\test\autoload.php alien-framework\test\core\ -vvv --testdox --colors`
-
-*Note: `alien-framework` is name of directory with project itself.*
+2. Run following command:
+`vendor\bin\phpunit.bat -c phpunit.dist.xml -vvv --colors`
 
 ## Modifications ##
 
